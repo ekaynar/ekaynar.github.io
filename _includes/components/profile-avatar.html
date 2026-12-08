@@ -1,21 +1,11 @@
-<p class="card-text d-none d-sm-block">
+<p class="card-text mb-2">
     <a href="{{site.baseurl}}{% link _pages/index.md %}">
-        <img class="profile-image rounded-circle w-75"  src="{{ site.baseurl }}{{ site.avatar }}" />
+        <img class="profile-image rounded-circle" src="{{ site.baseurl }}{{ site.avatar }}" alt="{{site.name}}" style="max-width: 135px; width: 65%; min-width: 95px;" />
     </a>
 </p>
-<!--<h4 class="card-title d-none d-sm-block">{{site.name}}</h4>-->
 
-<h4 class="card-title d-none d-sm-block font-weight-bold" style="font-size: 1.35rem; margin-bottom: 0.35rem;">Distinguished Engineer</h4>
-<h5 class="card-title d-none d-sm-block" style="font-size: 1.15rem; margin-bottom: 0.2rem;">Storage CTO</h5>
-<h5 class="card-title d-none d-sm-block font-weight-bold" style="font-size: 1.15rem; margin-bottom: 0.5rem; color: #0076ce;">Dell Technologies</h5>
-<h6 class="card-title d-none d-sm-block font-weight-bold" style="font-size: 0.95rem; margin-top: 0.35rem;">Ph.D. in Computer Science, Boston University</h6>
-
-<div class="d-sm-none text-center my-2">
-    <a href="{{site.baseurl}}{% link _pages/index.md %}">
-        <img class="profile-image rounded-circle mb-2" src="{{ site.baseurl }}{{ site.avatar }}" style="width: 100px !important;" />
-    </a>
-    <h5 class="font-weight-bold mb-1">{{site.name}}</h5>
-    <div class="font-weight-bold" style="font-size: 1.1rem; color: #212529;">Distinguished Engineer</div>
-    <div style="font-size: 1rem; color: #0076ce; font-weight: 600;">Storage CTO, Dell Technologies</div>
-    <div style="font-size: 0.9rem; font-weight: 600;" class="text-muted mt-1">Ph.D. in Computer Science, Boston University</div>
-</div>
+<h4 class="card-title font-weight-bold d-lg-none mb-1" style="font-size: 1.35rem; color: #212529;">{{site.name}}</h4>
+<h4 class="card-title font-weight-bold" style="font-size: 1.25rem; margin-bottom: 0.25rem;">Distinguished Engineer</h4>
+<h5 class="card-title mb-1" style="font-size: 1.1rem;">Storage CTO</h5>
+<h5 class="card-title font-weight-bold mb-2" style="font-size: 1.1rem; color: #0076ce;">Dell Technologies</h5>
+<h6 class="card-title font-weight-bold text-muted mb-0" style="font-size: 0.92rem;">Ph.D. in Computer Science, Boston University</h6>

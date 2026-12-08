@@ -13,17 +13,25 @@
 
 <div class="container site-container" id="top">
     <div class="row">
-        <div class="d-none d-lg-block col-lg-4 col-xl-{{ col1 }} side">
+        <div class="col-12 col-lg-4 col-xl-{{ col1 }} mb-4 mb-lg-0 side">
             {% include bars/side.html %}
         </div>
-        <div class="col-md-12 col-lg-8 col-xl-{{ col2 }} pb-4 content">
+        <div class="col-12 col-lg-8 col-xl-{{ col2 }} pb-4 content">
             {{ content }}
-        </div>
-        <div class="col-md-12 d-lg-none bottom">
-            {% include bars/bottom.html %}
         </div>
     </div>
 </div>
+
+<script type="text/javascript">
+$(document).ready(function () {
+    $('.navbar-nav .nav-link').on('click', function () {
+        var href = $(this).attr('href');
+        if ($('.navbar-toggler').is(':visible') && href && (href.indexOf('#') !== -1)) {
+            $('.navbar-collapse').collapse('hide');
+        }
+    });
+});
+</script>
 
 <script type="text/javascript">
 /*!
