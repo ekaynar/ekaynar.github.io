@@ -7,8 +7,9 @@
         <ul class="navbar-nav ml-auto">
         {% for item in site.data.nav %}
             <li class="nav-item">
-                <a href='{% if item.href contains ":" %}{% else %}{{ site.baseurl }}/{% endif %}{{ item.href }}'
-                   class="nav-link">
+                <a href='{% if item.href contains ":" or item.href contains "#" %}{{ item.href }}{% else %}{{ site.baseurl }}/{{ item.href }}{% endif %}'
+                   class="nav-link{% if item.title == 'LinkedIn' %} nav-linkedin{% endif %}"
+                   {% if item.href contains ":" %}target="_blank"{% endif %}>
                     {{ item.title }}
                 </a>
             </li>

@@ -3,315 +3,139 @@ title:
 layout: defaults/page
 permalink: index.html 
 narrow: true
-skills:
-  - Team Leadership
-  - Technical Architecture
-  - User Interface Design
-  - Project Management
 ---
-I have just receieved my Ph.D. (May 2022) from the Department of Computer Science at Boston University. I am working with <a href="https://www.bu.edu/eng/profile/orran-krieger/">Prof. Orran Krieger</a>, <a href="http://people.csail.mit.edu/rudolph/">Prof. Larry Rudolph</a> and <a href="http://www.ccs.neu.edu/home/pjd/index.html"> Prof. Peter Desnoyers</a>. 
-<br>
-I'm a member of <a target="_blank" href="http://www.bu.edu/cs/research/systems/"> the Systems Research Group</a>, and associated with <a target="_blank" href="https://massopen.cloud/">Mass Open Cloud</a> and <a target="_blank" href="https://research.redhat.com/">Red Hat Research.</a>
+I am a **Distinguished Engineer** in **Dell’s Storage CTO organization**, where my focus is on advancing storage technologies for modern AI workloads and building a robust, open AI ecosystem through strategic partnerships and active community engagement. Current professional updates and network: **<a href="https://www.linkedin.com/in/emine-ugur-kaynar-010b62128/" target="_blank">LinkedIn</a>**.
+ 
+I lead efforts to accelerate AI inference within the Dell AI Data Platform and Dell Storage Engines, with the main focus on **KV cache offloading** for **large language models** and **multimodal models**, driving innovations in storage connectors, protocols, data paths, and end-to-end I/O pipelines to meet the performance demands of large-scale AI systems.
 
-<b>Interests:</b>Cloud Computing, Large Scale Distributed Systems, Cloud Storage Systems, Performance Evaluation
-<br>
-<b>Skills:</b> Ceph, OpenStack, Alluxio, Hadoop, Spark, C++, Bash, Python
-<br>
+My work spans deep storage–compute integration and open source collaboration, ensuring that next-generation storage platforms deliver highly scalable, low-latency data access required for emerging AI workloads.
 
-I am passionate about building large distributed systems and contributing to open source projects.
-My research focuses on building efficient and flexible systems for the growing data demands of modern high-end applications running on existing as well as emerging cloud computing platforms.
-I worked on the design/development of scalable cloud-based platforms and improving the performance and efficiency of distributed frameworks. 
+<p class="mb-1">I represent Dell at industry committees including:</p>
+<ul class="mb-3" style="margin-top: 0; padding-left: 1.25rem;">
+<li><b>SNIA</b> Storage.AI Working Group</li>
+<li><b>SNIA</b> AI Data Workloads Technical Work Group (TWG)</li>
+<li><b>MLCommons</b> MLPerf Storage Working Group</li>
+</ul>
 
+I received my **Ph.D. in Computer Science** (Distributed Caching for Object Storage) from **Boston University**, where I worked with professors <a href="https://www.bu.edu/eng/profile/orran-krieger/" target="_blank">Orran Krieger</a>, <a href="http://people.csail.mit.edu/rudolph/" target="_blank">Larry Rudolph</a>, and <a href="http://www.ccs.neu.edu/home/pjd/index.html" target="_blank">Peter Desnoyers</a>.
 
-<!--My research interests lie broadly in the fields of  <b>cloud computing</b>, <b>distributed systems</b> and <b>cloud storage systems</b>. 
-<br>
-Currently, my research is focused on storage-related topics including <b>caching systems</b>, <b>object storage</b>, <b>erasure coding</b> and <b>distributed storage systems</b>.
--->
 <div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
+</div>
+
+### Current Focus Areas at Dell Technologies
+<div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
+<ul>
+<li><b>KV Cache Offloading for AI Inference:</b> Leading efforts to build multi-tier KV cache storage solutions with Dell Storage Engines and open partners like vLLM, LMCache, NVIDIA Dynamo, and NIXL.</li>
+<li><b>Agentic Workloads:</b> Characterizing storage capacity, bandwidth, and I/O requirements, including session retention, for long-horizon AI agents.</li>
+<li><b>Physical AI &amp; World Models:</b> Storage requirements for next-generation robotics and multimodal AI workloads.</li>
+<li><b>Storage Connectors for AI (GDS/RDMA):</b> Developing connectors that move AI workload data across GPU, memory, and storage tiers.</li>
+</ul>
+</div>
+
+### Recent Talks & Articles
+<div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
+<div class="text-uppercase text-muted font-weight-bold mb-2" style="font-size: 0.82rem; letter-spacing: 0.08em; border-bottom: 1px solid #e9ecef; padding-bottom: 5px;">SNIA Talks (YouTube &amp; Slides)</div>
+<ul class="mb-3">
+<li><b>SNIA SDC (Sep 2026):</b> <a target="_blank" href="https://www.youtube.com/watch?v=ZHH2TTcfXPw">How Emerging Trends Are Reshaping KV Cache: Data Paths, Reuse, and Interoperability Challenges</a> [<a target="_blank" href="https://www.snia.org/sniadeveloper/session/19774">Slides</a>]</li>
+<li><b>SNIA SDC StorageAI™ (Sep 2026):</b> <a target="_blank" href="https://www.youtube.com/watch?v=wBUuLPOe5YY">Scaling Inference with KV Cache Storage Offload &amp; RDMA-Accelerated Architecture</a> [<a target="_blank" href="https://www.snia.org/sniadeveloper/session/19564">Slides</a>]</li>
+<li><b>SNIA SDC (Sep 2025):</b> <a target="_blank" href="https://www.youtube.com/watch?v=KkNct8xT250">KV-Cache Storage Offloading for Efficient Inference in LLMs</a> [<a target="_blank" href="https://www.snia.org/sniadeveloper/session/19301">Slides</a>]</li>
+<li><b>SNIA Webinar (Oct 2024):</b> <a target="_blank" href="https://youtu.be/vycUUhlRmVs">AI Storage: The Critical Role of Storage in Optimizing AI Training Workloads</a> [<a target="_blank" href="https://snia.org/educational-library/critical-role-storage-optimizing-ai-training-workloads-2024">Slides</a>]</li>
+</ul>
+
+<div class="text-uppercase text-muted font-weight-bold mt-4 mb-2" style="font-size: 0.82rem; letter-spacing: 0.08em; border-bottom: 1px solid #e9ecef; padding-bottom: 5px;">Technical Articles &amp; Blog Posts</div>
+<ul>
+<li><b>Dell InfoHub (Nov 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/infohub/articles/keeping-pace-with-gb300-scaling-agentic-ai-inference-with-dell-powerscale-kv-cache">Keeping Pace with GB300: Scaling Agentic AI Inference with Dell PowerScale KV-Cache</a></li>
+<li><b>Dell InfoHub (Oct 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/infohub/articles/how-emerging-model-architectures-are-reshaping-kv-cache-storage">How Emerging Model Architectures Are Reshaping KV Cache Storage</a></li>
+<li><b>Dell InfoHub (Oct 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/infohub/articles/dell-tensor-kv-cache-toward-tensor-native-storage-for-ai-workloads#GUID-00F5B39F-55B6-4346-BAB6-F0AD6684C283">Dell Tensor KV Cache: Toward Tensor-Native Storage for AI Workloads</a></li>
+<li><b>Dell Blog (Sep 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/blog/faster-gpus-and-smaller-caches-raise-the-bar-for-storage/">Faster GPUs and Smaller Caches Raise the Bar for Storage</a></li>
+<li><b>Dell InfoHub (Aug 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/infohub/articles/scaling-multi-turn-llm-inference-with-kv-cache-storage-offload-and-dell-rdma-accelerated-architecture">Scaling Multi-Turn LLM Inference with KV Cache Storage Offload and Dell RDMA</a></li>
+<li><b>Dell InfoHub (Jul 2026):</b> <a target="_blank" href="https://www.dell.com/en-us/infohub/articles/from-bottleneck-to-breakthrough-scalable-kv-cache-offloading-with-dell-ai-storage-engines">From Bottleneck to Breakthrough: Scalable KV Cache Offloading with Dell AI Storage Engines</a></li>
+</ul>
 </div>
 
 ### Education
 <div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
 <ul>
 <li>
-<b>
-Ph.D. in Computer Science</b> - Boston University, May 2022 <br/>
+<b>Ph.D. in Computer Science</b> - Boston University, May 2022 <br/>
 <ul>
-<li> Dissertation: Cooperative Caching for Object Storage (Advisor: Orran Krieger)</li>
+<li>Dissertation: <i>Cooperative Caching for Object Storage</i> (Advisor: Orran Krieger)</li>
 </ul>
 </li>
 
 <li>
-<b>M.Sc. in Computer Science</b> - SUNY at Binghamton,  August 2013 <br/>
+<b>M.Sc. in Computer Science</b> - SUNY at Binghamton, August 2013 <br/>
 <ul>
-<li>Thesis: Impact of Encryption on Live Virtual Machine Migration (Advisor: Ping Yang) </li>
+<li>Thesis: <i>Impact of Encryption on Live Virtual Machine Migration</i> (Advisor: Ping Yang)</li>
 </ul>
 </li>
 
 <li>
-<b>B.Sc. in Information Systems Engineering</b> - Bogazici University/SUNY at Binghamton,  May 2011 <br/>
+<b>B.Sc. in Information Systems Engineering</b> - Bogazici University / SUNY at Binghamton, May 2011
 </li>
 </ul>
-
 </div>
 
 ### Open Source Software
 <div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
-D3N Data Cache For Ceph Object Storage, Merged into Ceph by Red Hat, 2021. 
-<a target="_blank" href="https://docs.ceph.com/en/quincy/radosgw/d3n_datacache/">[Ceph Documentation]</a>
-<br/>
+<p class="mb-0">
+<b>D3N Data Cache for Ceph Object Storage</b> <span class="text-nowrap">(<a target="_blank" href="https://docs.ceph.com/en/quincy/radosgw/d3n_datacache/">Ceph Documentation</a>)</span> — Developed as part of my Ph.D. thesis on cooperative caching for object storage, and merged upstream into Ceph by Red Hat (2021).
+</p>
 </div>
 
-### Selected Research Projects
-
-<div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
-
-<ul>
-<li><b> D4N (<u>D</u>irectory Based D3N)</b>
-is a directory-based cooperative cache that provides a distributed directory for a global state, re-uses the existing data lake (Ceph) software for implementing a write tier and exploits the semantics of immutable objects to move aged objects to the shared data lake.
-<br/>
-We are still in the process of upstreaming the D4N and convincing the Ceph upstream community.
-<br/>
-<a target="_blank" href="https://github.com/ekaynar/ceph-master/tree/datacache">[Github]</a>
-<a target="_blank" href="https://research.redhat.com/blog/research_project/hybrid-cloud-cache/">[Red Hat Research D4N Page]</a>
-</li>
-</ul>
-
-<ul>
-<li><b>D3N (<u>D</u>atacenter-scale <u>D</u>ata <u>D</u>elivery <u>N</u>etwork)</b>
-is a multi layer cooperative caching extension to storage system itself as a solution to network constrained data centers. 
-D3N enables data sharing across analytic clusters (e.g., Spark) in a data center, and dynamically adapts to changes in access patterns.
-<!--D3N has been <b>upstreamed</b> into the <b>Ceph</b> code base by <i>Red Hat</i> and is available as an experimental feature in Ceph today.-->
-<br/>
-<a target="_blank" href="https://docs.ceph.com/en/quincy/radosgw/d3n_datacache/">[Ceph Documentation]</a>
-<a target="_blank" href="https://massopen.cloud/research-and-development/cloud-research/d3n/">[Project Page]</a>
-<a target="_blank" href="https://research.redhat.com/blog/research_project/d3n-multilayer-cache/">[Red Hat Research D3N Page]</a>
-<a target="_blank" href="https://research.redhat.com/wp-content/uploads/2019/05/RRQ-Vol1-2.pdf">[Article]</a>
-<a target="_blank" href="https://ieeexplore.ieee.org/abstract/document/9006396">[Paper]</a>
-</li>
-</ul>
-
-<ul>
-<li><b>Elastic Secure Infrastructure (ESI):</b>
-Involved ESI project which explores how to build a secure bare-metal elastic infrastructure for data centers and efficiently multiplexing bare-metal servers between different tenants. <a target="_blank" href="https://github.com/CCI-MOC/m2">Bare-Metal Imaging (BMI)</a> prototype we developed is a generic bare-metal provisioning solution for rapid deployment of bare-metal nodes on demand, and brings attractive image management capabilities (e.g., fast snapshotting, cloning, rapid provisioning etc.) of virtualized solutions to bare-metal systems.
-
-
-<br/>
-<a target="_blank" href="https://massopen.cloud/research-and-development/reproducible-cloud/elastic-secure-infrastructure-esi/">[Project Page]</a>
-</li>
-</ul>
-
-</div>
-
-
-<!--<h4>Erasure Coding for Performance</h4>
-<ul>
-<li>In this project, we provide a detailed performance comparison of replication and erasure coding in
-a modern distributed object store deployment using a simple mathematical model and empirical
-analysis, and investigate the impact of storage solution characteristics (e.g. disk capacity, network
-bandwidth) and workloads I/O profiles (read/write ratios) on the performance. In addition, we
-show that a simple read cache increases the write fraction of the workload significantly, where
-erasure coding has an great advantage. For both approaches, we point the possible improvements
-which may improve the performance of redundancy solutions.</li>
-</ul>
--->
-### Publications
-
+### Selected Publications
 <div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
 <ul>
-
-
-<li>
-<b>Universal Data Center Cache</b>, <i>Submitted (2022)</i>
-<br/>
-<b>E. U. Kaynar</b>, A. Mosayyebzadeh, M. Abdi, M. Benjamin, L. Rudolph, P. Desnoyers, O. Krieger 
+<li class="mb-3">
+<a target="_blank" href="https://open.bu.edu/handle/2144/45293"><b>Cooperative Caching for Object Storage</b></a> — <i>Ph.D. Dissertation</i>, Boston University (2022)<br/>
+<b>E. U. Kaynar</b> (Advisor: Orran Krieger)
 </li>
-<br/>
 
-
-<li>
-<b>Cooperative Caching For Object Storage</b>, <i>Ph.D. Dissertation</i>, 2022
-<br/>
-<b>E. U. Kaynar</b>
-<br/>
+<li class="mb-3">
+<a target="_blank" href="https://doi.org/10.1145/3492321.3524271"><b>Beating the I/O Bottleneck: A Case for Log-structured Virtual Disks</b></a> — <i>EUROSYS 2022</i><br/>
+M. H. Hajkazemi, V. Aschenbrenner, M. Abdi, <b>E. U. Kaynar</b>, A. Mosayyebzadeh, O. Krieger, P. Desnoyers
 </li>
-<br />
 
-
-
-<li>
-<b>Beating the I/O Bottleneck: A Case for Log-structured Virtual Disks</b>, <i>EUROSYS 2022</i>
-<br/>
-M. H. Hajkazemi, Vojtech Aschenbrenner, M. Abdi, <b>E. U. Kaynar</b>, A. Mosayyebzadeh, O. Krieger, P. Desnoyers,
-<a target="_blank" href="publications/lsvd-eurosys22.pdf">[Paper]</a>
+<li class="mb-3">
+<a target="_blank" href="https://www.usenix.org/conference/fast21/presentation/abdi"><b>A Community Cache with Complete Information</b></a> — <i>USENIX FAST 2021</i><br/>
+M. Abdi, A. Mosayyebzadeh, M. H. Hajkazemi, <b>E. U. Kaynar</b>, A. Turk, L. Rudolph, O. Krieger, P. Desnoyers
 </li>
-<br/>
 
-
-<li>
-<b>A Community Cache with Complete Information</b>, <i>USENIX FAST 2021</i>
-<br/>
-M. Abdi, A. Mosayyebzadeh, M. H. Hajkazemi, <b>E. U. Kaynar</b>, A. Turk, L. Rudolph, O. Krieger, P. Desnoyers,
-<a target="_blank" href="publications/kariz-fast21.pdf">[Paper]</a>
+<li class="mb-3">
+<a target="_blank" href="https://doi.org/10.1109/BigData47090.2019.9006396"><b>D3N: A multi-layer cache for the rest of us</b></a> — <i>IEEE BIGDATA 2019</i><br/>
+<b>E. U. Kaynar</b>, M. Abdi, M. H. Hajkazemi, A. Turk, R. R. Sambasivan, L. Rudolph, P. Desnoyers, O. Krieger
 </li>
-<br />
 
-<li>
-<b>D3N: A multi-layer cache for the rest of us</b>, <i>IEEE BIGDATA 2019 </i>
-<br/> 
-<b>E. U. Kaynar</b>, M. Abdi, M. H. Hajkazemi, A. Turk, R. R. Sambasivan, L. Rudolph, P. Desnoyers, O. Krieger,
-<a target="_blank" href="publications/ekaynar_bigdata19.pdf">[Paper]</a>
+<li class="mb-3">
+<a target="_blank" href="https://doi.org/10.1109/IC2E.2018.00028"><b>M2: Malleable Metal as a Service</b></a> — <i>IEEE IC2E 2018</i><br/>
+A. Mohan, A. Turk, R. S. Gudimetla, S. Tikale, J. Hennessey, <b>E. U. Kaynar</b>, G. Cooperman, P. Desnoyers, O. Krieger
 </li>
-<br />
 
-<!--
-<li>
-<b>D3N: A multi-level cache for improving big-data applications’ performance in datacenters with imbalanced networks</b>, <i>USENIX ATC 2018 </i>
-<br/> 
-<b>E. U. Kaynar</b>, M. H. Hajkazemi, M. Abdi, A. Turk, R. R. Sambasivan, L. Rudolph, D. Cohen, P. Desnoyers, O. Krieger,
-<a target="_blank" href="publications/d3n_poster.pdf">[Poster]</a> 
+<li class="mb-3">
+<a target="_blank" href="https://www.usenix.org/conference/hotcloud16/workshop-program/presentation/turk"><b>An Experiment on Bare-Metal BigData Provisioning</b></a> — <i>USENIX HotCloud 2016</i><br/>
+A. Turk, R. S. Gudimetla, <b>E. U. Kaynar</b>, J. Hennessey, S. Tikale, P. Desnoyers, O. Krieger
 </li>
-<br />
--->
 
-<li>
-<b>M2: Malleable Metal as a Service</b>, <i>IEEE IC2E 2018</i>
-<br/>
-A. Mohan, A. Turk, R. S. Gudimetla, S. Tikale, J. Hennesey, <b>E. U. Kaynar</b>,
-G. Cooperman, P. Desnoyers, O. Krieger,
-<a target="_blank" href="publications/m2.pdf">[Paper]</a>
+<li class="mb-3">
+<a target="_blank" href="https://doi.org/10.1145/2987550.2987588"><b>HIL: Designing an Exokernel for the Data Center</b></a> — <i>SoCC 2016</i><br/>
+J. Hennessey, S. Tikale, A. Turk, <b>E. U. Kaynar</b>, C. Hill, P. Desnoyers, O. Krieger
 </li>
-<br />
 
-<li><b>An Experiment on Bare-Metal BigData Provisioning</b>, <i>USENIX HotCloud 2016</i>
-<br/>
-A. Turk, R. S. Gudimetla, <b>E. U. Kaynar</b>, J. Hennessey, S. Tikale, P. Desnoyers, O. Krieger,
-<a target="_blank" href="publications/bmi-hotcloud16.pdf">[Paper]</a>
+<li class="mb-3">
+<a target="_blank" href="https://doi.org/10.1109/CLOUD.2015.87"><b>Performance Analysis of Encryption in Securing the Live Migration of Virtual Machines</b></a> — <i>IEEE CLOUD 2015</i><br/>
+Y. Hu, S. Panhale, T. Li, <b>E. U. Kaynar</b>, D. Chan, U. Deshpande, P. Yang, K. Gopalan
 </li>
-<br />
-
-
-   <li><b> HIL: Designing an Exokernel for the Data Center</b>, <i>SoCC 2016</i> 
-	<br/>
-   J. Hennessey, S. Tikale, A. Turk, <b>E. U. Kaynar</b>, C. Hill, P. Desnoyers, O. Krieger, 
-   <a target="_blank" href="publications/hil-socc16.pdf">[Paper]</a>
-   </li>
-<br />
-
-   <li><b>Performance Analysis of Encryption in Securing the Live Migration of Virtual Machines</b>, <i>IEEE CLOUD 2015</i>
-   <br/>
-    Y. Hu, S. Panhale, T. Li, <b>E. U. Kaynar</b>, D. Chan, U. Deshpande, P. Yang, K. Gopalan, 
-  <a target="_blank" href="publications/cloud15.pdf">[Paper]</a>
-   </li>
-   <br/>
-   
-  <li><b>Impacts of Encryption on the Performance of Virtual Machine Migration</b>, <i>M.Sc. Thesis</i>,2013
-   <br/>E. U. Kaynar
-   </li>
-
 </ul>
 </div>
 
-### Experience
+### Ph.D. & Academic Talks
 <div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
 <ul>
-
-<li> <b>Red Hat</b>, Boston<br>
-<b> Research Intern </b>, May 2017 to Present<br>
-<!--<b>Projects:</b>-->
-	<ul>
-	<li> Hybrid Cloud Cache</li>
-	<li> Upstreaming D3N into Ceph Object Storage</li>
-    <li> Impact of node/rack failure and recovery on Ceph Object Storage </li>
-	<li> Performance analysis of erasure coding and replication for Ceph Object Storage </li>
-	</ul>
-</li>
-
-<li> <b>Mass Open Cloud (MOC) Alliance</b>, Boston<br>
-<b>System Researcher</b>, May 2015 - Present <br>
-<!--<b>Projects:</b>-->
-	<ul>
-    <li>Big Data Platform</li>
-	<li>Monitoring Platform</li>
-<!--	<li>Automated Deployment of Big Data Processing Environment</li>-->
-	</ul>
-
-</li>
-
+<li><b>Open Cloud Workshop (Dec 2020):</b> <a target="_blank" href="https://www.youtube.com/watch?v=O1b4-W1OuLE">Hybrid Cloud Storage</a></li>
+<li><b>DevConf.us (Aug 2019):</b> <a target="_blank" href="https://www.youtube.com/watch?v=troLFFM6btc">D3N: A Multi-Layer Cache for Data Centers</a></li>
+<li><b>Mass Open Cloud Workshop (Mar 2019):</b> <a target="_blank" href="https://www.youtube.com/watch?v=9EGuEXWf8ts">D3N: Multi-Layer Cache for Improving Big-Data Apps Performance</a></li>
+<li><b>OpenStack Summit (May 2017):</b> <a target="_blank" href="https://www.openstack.org/videos/summits/boston-2017/big-data-as-a-service-at-mass-open-cloud">Big Data as a Service at Mass Open Cloud</a></li>
 </ul>
 </div>
 
-### Teaching and Mentoring Experience
-<div class="card card-post w-100 border-top-0 border-left-0 border-right-0 rounded-0 mb-4">
-<ul>
-
-<li> <b>Mentoring</b><br/>
-<i>Department of Computer Science, Boston University</i>
-<ul>
-<li><b>Accelerating Ceph Cloud Storage with D4N</b>
-<a target="_blank" href="https://github.com/EC528-Project/ceph">[GitHub]</a>,
-team of 4 graduate students
-</li>
-
-<li><b>Ceph RGW S3-Select Caching</b>
-<a target="_blank" href="https://github.com/CS6620-S21/D4N-S3Select-Caching">[GitHub]</a>,
-team of 4 graduate students
-</li>
-
-<li><b>Ceph RGW Cache Prefetching</b>
-<a target="_blank" href="https://github.com/bu-528-sp19/Ceph-RGW-Prefetching">[GitHub]</a>,
-team of 3 graduate students
-</li>
-
-<li><b>Mass Open Cloud Monitoring Platform</b>
-<a target="_blank" href="https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring">[GitHub]</a>,
-team of 3 graduate students
-</li>
-</ul>
-</li>
-
-<li><b>Teaching Assistant</b><br/>
-<i>Department of Computer Science, Boston University</i>
-<ul>
-<li>Cloud Computing</li>
-<li>Introduction to Application Programming </li>
-<li>Introduction to Computer Science </li>
-</ul>
-
-<i>Department of Computer Science, SUNY at Binghamton</i>
-<ul>
-<li>Introduction to Computer Security</li>
-<li>Programming Languages</li>
-</ul>
-</li>
-</ul>
-</div>
-
-
-### Talks and Presentations
-<ul>
-<li><b>Hybrid cloud storage</b>,
-Open Cloud Workshop 2020, Boston MA,
-<a target="_blank" href="https://www.youtube.com/watch?v=O1b4-W1OuLE">[video]</a>
-</li> 
-
-
-<li> <b>D3N: A multi-layer cache for data centers</b>,
-DevConf.us 2019, Boston MA,
-<a target="_blank" href="https://www.youtube.com/watch?v=troLFFM6btc">[video]</a>
-</li>
-
-<li><b> D3N: A multi-layer cache for improving big-data applications' performance</b>,
-Mass Open Cloud Workshop 2019, Boston MA,
-<a target="_blank" href="https://www.youtube.com/watch?v=9EGuEXWf8ts">[video]</a>
-</li> 
-
-<li><b>The Massachusetts Open Cloud:an Open Cloud eXchange</b>, Red Hat Summit 2017, Boston MA </li> 
-
-<li><b>Big Data as a Service at Mass Open Cloud</b>,
-Open Stack Summit 2017, Boston MA,
-<a target="_blank" href="https://www.openstack.org/videos/summits/boston-2017/big-data-as-a-service-at-mass-open-cloud">[video]</a>
-</li>
-
-</ul>
-
+<p class="text-muted text-center mt-5 mb-2" style="font-size: 0.85rem;">Note: This personal website is infrequently maintained. For current professional updates, please connect on <a href="https://www.linkedin.com/in/emine-ugur-kaynar-010b62128/" target="_blank">LinkedIn</a>.</p>

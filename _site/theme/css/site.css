@@ -3,19 +3,43 @@
 }
 
 body{
-
  font-size: 0.995rem;
  font-weight: 300;
- color: black;
+ color: #212529;
 }
-a{
+
+a, a:visited {
  font-size: 0.995rem;
- font-weight: 300;
+ font-weight: 400;
+ color: #0076ce !important;
+ text-decoration: none;
+ transition: color 0.15s ease-in-out;
+}
+
+a:hover, a:focus {
+ color: #004c87 !important;
+ text-decoration: underline !important;
+}
+
+a b, a strong {
+ color: inherit !important;
 }
 
 b, strong{
- color: black;
+ color: #212529;
  font-weight: 600;
+}
+
+.card-post ul li a {
+ color: #2b3035 !important;
+ text-decoration: underline !important;
+ text-decoration-color: #adb5bd !important;
+}
+
+.card-post ul li a:hover,
+.card-post ul li a:focus {
+ color: #0076ce !important;
+ text-decoration-color: #0076ce !important;
 }
 
 h6, h3, .h3 {
@@ -25,8 +49,14 @@ h4, h5{
     font-weight: 400;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
 .site-container {
     padding-top: 80px;
+    max-width: 1400px;
 }
 
 .icon {
@@ -40,6 +70,28 @@ h4, h5{
 
 .icon.red svg path {
     fill: #A00;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link.nav-linkedin {
+    color: #17a2b8 !important;
+    font-weight: 600 !important;
+}
+
+.navbar-dark .navbar-brand:hover,
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+    color: #ffffff !important;
+}
+
+.navbar-dark .navbar-nav .nav-link.nav-linkedin:hover,
+.navbar-dark .navbar-nav .nav-link.nav-linkedin:focus {
+    color: #5bc0de !important;
+    text-decoration: underline !important;
 }
 
 .list-title {
